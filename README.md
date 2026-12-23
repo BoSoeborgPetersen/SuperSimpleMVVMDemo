@@ -6,7 +6,7 @@ The Super Simple MVVM Demo shows how to create a very simple UML Editor (without
 Once you understand this demo, move on to the [WPF Demo](https://github.com/BoSoeborgPetersen/WPFDemo).
 
 ## Older versions
-The current version uses .NET 8. Earlier versions are part of this repository's history:
+The current version uses .NET 11. Earlier versions are part of this repository's history:
 
 | Version | Code |
 |---|---|
