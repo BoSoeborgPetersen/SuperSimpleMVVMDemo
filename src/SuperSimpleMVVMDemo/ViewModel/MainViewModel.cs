@@ -1,4 +1,4 @@
-﻿namespace _02350SuperSimpleMVVMDemo.ViewModel;
+﻿namespace SuperSimpleMVVMDemo.ViewModel;
 
 public class MainViewModel
 {

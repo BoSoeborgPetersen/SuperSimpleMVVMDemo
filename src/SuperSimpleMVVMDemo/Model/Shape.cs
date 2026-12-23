@@ -1,4 +1,4 @@
-﻿namespace _02350SuperSimpleMVVMDemo.Model;
+﻿namespace SuperSimpleMVVMDemo.Model;
 
 public record Shape(int X, int Y, int Width, int Height)
 {

@@ -3,7 +3,7 @@
 	<PropertyGroup>
 		<OutputType>WinExe</OutputType>
 		<TargetFramework>net8.0-windows</TargetFramework>
-		<RootNamespace>_02350SuperSimpleMVVMDemo</RootNamespace>
+		<RootNamespace>SuperSimpleMVVMDemo</RootNamespace>
 		<UseWPF>true</UseWPF>
 		<ApplicationIcon>Icon.ico</ApplicationIcon>
 		<Nullable>enable</Nullable>
@@ -11,7 +11,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<Using Include="_02350SuperSimpleMVVMDemo.Model"/>
+		<Using Include="SuperSimpleMVVMDemo.Model"/>
 		<Using Include="System.Collections.ObjectModel"/>
 		<Using Include="System.Windows"/>
 	</ItemGroup>
